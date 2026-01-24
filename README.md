@@ -95,17 +95,18 @@ Browse our complete collection of 1000+ prompts, organized in sets of 100 for ea
 
 <div align="center">
 
-### 🎯 Coming Soon: Your Ultimate Prompt Companion
+### 🎯 Your Ultimate Prompt Companion
 
 **PromptBase** — A comprehensive mobile and web application featuring:
 
-- 🗂️ **5,000+ Curated Prompts** across multiple AI models
+- 🗂️ **12,000+ Curated Prompts** across multiple AI models
 - 🔖 **Smart Organization** with tags and categories
 - 💾 **Personal Collections** to save your favorites
 - 🔄 **Regular Updates** with trending prompts
 - 🌐 **Cross-Platform** support (NanoBanana Pro, GPT, DALL-E, Midjourney, and more)
 
 **⭐ Star this repository to get notified when we launch!**
+*Download Now [Link](https://play.google.com/store/apps/details?id=com.ionicerrrrscode.promptbase&hl=en)*
 
 </div>
 
